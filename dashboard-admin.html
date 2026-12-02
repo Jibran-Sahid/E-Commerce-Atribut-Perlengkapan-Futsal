@@ -75,6 +75,25 @@
                 </div>
             </div>
 
+            <div style="margin-top:15px">
+                <label for="gambarProduk">Foto Produk</label>
+                <input
+                    type="file"
+                    id="gambarProduk"
+                    name="gambar"
+                    accept="image/*"
+                >
+                <small class="muted">Pilih foto JPG, PNG, atau WEBP. Maksimal 1,5 MB.</small>
+                <div style="margin-top:10px">
+                    <img
+                        id="previewGambar"
+                        src=""
+                        alt="Preview foto produk"
+                        style="display:none;max-width:180px;max-height:180px;object-fit:contain;border:1px solid #ddd;border-radius:8px;padding:5px"
+                    >
+                </div>
+            </div>
+
             <label>Deskripsi</label>
             <textarea name="deskripsi"></textarea>
 

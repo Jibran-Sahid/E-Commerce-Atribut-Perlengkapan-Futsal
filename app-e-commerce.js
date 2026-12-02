@@ -820,6 +820,17 @@ function editProduct(id) {
     form.supplier.value = product.supplier;
     form.deskripsi.value = product.deskripsi;
 
+    let preview = document.getElementById('previewGambar');
+    if (preview) {
+        if (product.gambar) {
+            preview.src = product.gambar;
+            preview.style.display = 'block';
+        } else {
+            preview.src = '';
+            preview.style.display = 'none';
+        }
+    }
+
     document.getElementById('productFormTitle').textContent =
         'Edit Produk';
 
