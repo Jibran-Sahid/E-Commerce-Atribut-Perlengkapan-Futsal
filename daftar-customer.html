@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Customer</title>
+    <link rel="stylesheet" href="style-e-commerce.css">
+</head>
+<body data-page="register">
+
+<header class="topbar">
+    <a class="brand" href="halaman-utama.html">⚽ E-Commerce Futsal</a>
+    <nav class="nav" id="nav"></nav>
+</header>
+
+<main class="container">
+    <div id="notice"></div>
+
+    <form class="form" id="registerForm">
+        <h2>Daftar Customer</h2>
+
+        <label>Nama lengkap</label>
+        <input type="text" name="nama" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Password (minimal 6 karakter)</label>
+        <input type="password" name="password" minlength="6" required>
+
+        <button>Buat Akun</button>
+
+        <p>Sudah punya akun?
+            <a href="login-e-commerce.html">Login</a>
+        </p>
+    </form>
+</main>
+
+<footer class="footer">E-Commerce Futsal</footer>
+<script src="app-e-commerce.js"></script>
+</body>
+</html>
